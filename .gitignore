@@ -1,0 +1,4 @@
+Manifest.toml
+**/Manifest.toml
+.vscode
+.github/copilot-instructions.md
