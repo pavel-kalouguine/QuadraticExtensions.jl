@@ -1,4 +1,10 @@
 name = "QuadraticExtensions"
 uuid = "e84c1cd7-da72-43f7-8c30-8570155c4fb0"
-authors = ["Pavel Kalugin <pkfrance@yahoo.com> and contributors"]
 version = "0.1.0"
+authors = ["Pavel Kalugin <pkfrance@yahoo.com> and contributors"]
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
